@@ -457,6 +457,56 @@ p:last-child {
   gap: 0.9rem;
 }
 
+@media (max-width: 700px) {
+  .hero {
+    min-height: min(88vh, 44rem);
+    align-items: end;
+    padding: 6.5rem 0 2.75rem;
+  }
+
+  .hero__bg {
+    background-position: 78% center;
+  }
+
+  .hero__scrim {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(7, 14, 26, 0.55) 0%,
+        rgba(7, 14, 26, 0.28) 28%,
+        rgba(7, 14, 26, 0.45) 62%,
+        rgba(7, 14, 26, 0.72) 100%
+      ),
+      linear-gradient(
+        105deg,
+        rgba(7, 14, 26, 0.55) 0%,
+        rgba(7, 14, 26, 0.22) 48%,
+        rgba(7, 14, 26, 0.08) 100%
+      );
+  }
+
+  .hero__title {
+    max-width: 11ch;
+    font-size: clamp(1.9rem, 9vw, 2.45rem);
+  }
+
+  .hero__lede {
+    max-width: 28rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 20rem;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+}
+
 /* Focus */
 .section--focus {
   background: #fff;
