@@ -716,6 +716,7 @@ p:last-child {
 .section--contact {
   background: #0b1528;
   color: #fff;
+  padding-bottom: clamp(2rem, 4vw, 3rem);
 }
 
 .section--contact .eyebrow {
@@ -737,7 +738,7 @@ p:last-child {
 
 .contact-form {
   max-width: 36rem;
-  margin: 0 auto var(--space-lg);
+  margin: 0 auto 0;
   text-align: left;
 }
 
