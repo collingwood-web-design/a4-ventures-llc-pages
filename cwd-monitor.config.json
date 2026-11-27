@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "site_id": "17fd82a0-9412-4bb1-80d4-4917a99991a4",
+  "environment": "production",
+  "agent_version": "1",
+  "collection_url": "https://cwd-site-monitor-collector.cwdmedia.workers.dev/v1/events"
+}
