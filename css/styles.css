@@ -439,6 +439,8 @@ p:last-child {
 
 .hero__accent {
   color: #6ea8e8;
+  font-style: italic;
+  font-weight: 500;
 }
 
 .hero__lede {
